@@ -4,7 +4,7 @@
 #  - dependencies installed from a hash-locked requirements file
 #  - application files owned by root and read-only for the runtime user
 #  - runs as an unprivileged user with a health check
-FROM python:3.13-slim@sha256:b3575dcf816cdacc5292df77a6e3e59b8941631078373a045efa2ac1e9c5c3b2
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
